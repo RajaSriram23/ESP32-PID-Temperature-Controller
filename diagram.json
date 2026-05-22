@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "author": "Raja Sriram",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-esp32-devkit-v1",
+      "id": "esp",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 100,
+      "left": 300,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": 100,
+      "left": 400,
+      "attrs": { "color": "red", "label": "HEATER" }
+    }
+  ],
+  "connections": [
+    [ "esp:D26",   "r1:1",    "red",   [] ],
+    [ "r1:2",      "led1:A",  "red",   [] ],
+    [ "led1:C",    "esp:GND.1", "black", [] ]
+]
+}
